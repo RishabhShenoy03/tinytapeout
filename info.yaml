@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Among Us DVD icon"      # Project title
-  author:       "RIshabh Shenoy"      # Your name
+  author:       "Rishabh Shenoy"      # Your name
   discord:      "agentlifeguy"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Among Us DVD icon"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
