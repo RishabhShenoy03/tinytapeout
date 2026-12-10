@@ -13,7 +13,7 @@ The design generates a 640 by 480 VGA signal and displays a bouncing 128 by 128 
 
 ## How to test
 
-Connect a TinyVGA PMOD and a compatible VGA display. Supply a 25 MHz clock, select the project, and pulse reset low. The image should move and bounce around the screen. Try UI0 and UI1 to select tile and color modes. The outputs follow the TinyVGA pinout: UO7 and UO3 carry horizontal and vertical sync, and the remaining six UO pins carry two bits for each color.
+Connect a TinyVGA PMOD and a compatible VGA display. Supply a 25.175 MHz clock, select the project, and pulse reset low. The image should move and bounce around the screen. Try UI0 and UI1 to select tile and color modes. The outputs follow the TinyVGA pinout: UO7 and UO3 carry horizontal and vertical sync, and the remaining six UO pins carry two bits for each color.
 
 ## External hardware
 
