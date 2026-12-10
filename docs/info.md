@@ -9,15 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
-Impostor be bouncing around
+The design generates a 640 by 480 VGA signal and displays a bouncing 128 by 128 pixel Among Us bitmap. Its position advances once per frame and changes direction at the screen edges. Set UI0 high to tile the image across the screen. Set UI1 high to cycle the sprite color when it bounces; low selects white.
 
 ## How to test
 
-Explain how to use your project
-Generate bitstream and enjoy
+Connect a TinyVGA PMOD and a compatible VGA display. Supply a 25.175 MHz clock, select the project, and pulse reset low. The image should move and bounce around the screen. Try UI0 and UI1 to select tile and color modes. The outputs follow the TinyVGA pinout: UO7 and UO3 carry horizontal and vertical sync, and the remaining six UO pins carry two bits for each color.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
-NIL
+TinyVGA PMOD and a VGA monitor.
+

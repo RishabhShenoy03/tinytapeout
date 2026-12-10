@@ -28,7 +28,7 @@ module tb ();
 `endif
 
   // Replace tt_um_example with your module name:
-  tt_um_RISHABHSHENOY03_AMONGUS (
+  tt_um_RISHABHSHENOY03_AMONGUS dut (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST
@@ -47,3 +47,4 @@ module tb ();
   );
 
 endmodule
+
